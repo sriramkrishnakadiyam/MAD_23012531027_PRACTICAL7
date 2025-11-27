@@ -106,4 +106,4 @@ Tap the trash icon next to any person’s entry to remove it from:
 The list
 
 The SQLite database
-![image alt]()
+![image alt](https://github.com/sriramkrishnakadiyam/MAD_23012531027_PRACTICAL7/blob/021d392f0c6f8894dc4ab0de095e9c0861a4484e/Screenshot%202025-11-27%20144034.png)
